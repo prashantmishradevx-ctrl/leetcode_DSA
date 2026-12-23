@@ -42,4 +42,16 @@ My LeetCode solutions and DSA practice.
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/prashantmishradevx-ctrl/leetcode_DSA/tree/master/0051-n-queens) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/prashantmishradevx-ctrl/leetcode_DSA/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/prashantmishradevx-ctrl/leetcode_DSA/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/prashantmishradevx-ctrl/leetcode_DSA/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
